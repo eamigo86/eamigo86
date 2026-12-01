@@ -1,78 +1,39 @@
-![Banner](https://github.com/eamigo86/eamigo86/blob/main/assets/header.png?raw=true)
-
-
-
-<img alt="Night Coding" src="https://github.com/eamigo86/eamigo86/blob/main/assets/Hi.gif?raw=true" width='40' align="left"/>
-
-### Hi there, I'm Ernesto
-
-👨🏽‍💻  &nbsp; A self-motivated tech enthusiast and Python 🐍 &nbsp;evangelist. Actually working as Senior Backend Developer at ISN with **Python, Django, Docker, GraphQL and PostgreSQL**.
-
-<img src="assets/stubparrot.gif" height="30"> Striving to maintain the perfect balance between ***It doesn't work...! Why?*** vs ***It works...! Why?***.
-
-🌱 &nbsp; I'm currently learning **Flutter** and loving it ❤
-
-👨🏽‍🎓 &nbsp; One of my **biggest motivations** is to **learn**.
-
-😍  &nbsp; I love attending *developer meetings, conferences, holding workshops,* and *sharing knowledge*.
-
-🤩 &nbsp; Perfect job would be 70% Backend, 20% DevOps, and 10% Frontend.
-
-🙋‍♂️ &nbsp; Pronouns: He/Him
-
-<!--📄 &nbsp;Please have a look at my [Resume](https://www.eamigo86.com/resume.html) for more details about me. I'm open to feedback and suggestions!-->
-
-<img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
-
-### 🛠 &nbsp;Tech Stack
-
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![Rust](https://img.shields.io/badge/-Rust-05122A.svg?style=flat&logo=rust)&nbsp;
-![Django](https://img.shields.io/badge/-Django-05122A?style=flat&logo=django&logoColor=092E20)&nbsp;
-![FastAPI](https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi)&nbsp;
-![Flask](https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask)&nbsp;
-![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker&logoColor=blue)&nbsp;
-![GraphQL](https://img.shields.io/badge/-GraphQL-05122A?style=flat&logo=graphql)&nbsp;\
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![React Native](https://img.shields.io/badge/-React_Native-05122A.svg?style=flat&logo=react)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)&nbsp;
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-05122A.svg?style=flat&logo=tailwind-css)&nbsp;\
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Gitlab](https://img.shields.io/badge/-Gitlab-05122A?style=flat&logo=gitlab)&nbsp;
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-05122A.svg?style=flat&logo=google-cloud)
-![Jira](https://img.shields.io/badge/-Jira-05122A?style=flat&logo=jira)&nbsp;\
-![PyCharm](https://img.shields.io/badge/-PyCharm-05122A?style=flat&logo=pycharm)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql)&nbsp;
-<!--![Dart](https://img.shields.io/badge/-Dart-05122A?style=flat&logo=dart)&nbsp;-->
-<!--![Flutter](https://img.shields.io/badge/-Flutter-05122A?style=flat&logo=flutter)&nbsp;-->
-
-### ⚙️ &nbsp;GitHub Analytics
-
-<p>
-<a href="https://github.com/eamigo86">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=eamigo86&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=eamigo86&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
-
-### :sparkles: Featured project
-
-<a href="https://github.com/eamigo86/graphene-django-extras" float="left">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=eamigo86&repo=graphene-django-extras&theme=tokyonight" height="150" />
-</a>
-
-### 🤝🏻 &nbsp;Connect with Me
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-dark.svg" alt="Ernesto Pérez Amigo, Senior Backend Developer: Python, Django, GraphQL" width="100%">
+</picture>
 
 <p align="center">
-  <a href="https://github.com/eamigo86"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="GitHub Ernesto"/></a>
-  <a href="https://www.linkedin.com/in/eamigo86/"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn"/></a>
-  <a href="mailto:eamigop86@gmail.com"><img src="https://img.icons8.com/bubbles/50/000000/gmail.png" alt="Email"/></a>
+  <a href="https://eamigo86.github.io/">Website</a> ·
+  <a href="https://eamigo86.github.io/es/">Sitio en español</a> ·
+  <a href="https://www.linkedin.com/in/eamigo86/">LinkedIn</a>
 </p>
-<p  align="center">
-<img src="https://visitor-badge.laobi.icu/badge?page_id=eamigo86.eamigo86" alt="visitor badge"/>       
-</p>
+
+## About
+
+I am a backend developer with experience since 2010, mostly building web services with Python, Django and GraphQL.
+
+Over my career I have worked in very different environments, from internal systems for the public sector to SaaS platforms and projects for strategy consulting clients. That variety has given me a solid foundation in API design, service architecture and maintaining production systems. Drawing on that experience, I have made major contributions to the performance of the projects I have worked on.
+
+In open source I am currently building django-graphex and dj-hyperview. Before that I created graphene-django-extras and graphene-django-subscriptions, two GraphQL libraries for Django that have been very well received by the community.
+
+My recent work also covers Rust and AI tooling: LLMs, RAG, agents and MCP.
+
+## Featured projects
+
+| Project | What it does |
+|---|---|
+| **[django-graphex](https://github.com/eamigo86/django-graphex)**<br>[docs](https://eamigo86.github.io/django-graphex/) | GraphQL for Django on graphql-core and Pydantic v2: a single model gives you queries, lists and write operations, with nested filtering, pagination and optional real-time subscriptions. Successor to my Graphene libraries. |
+| **[dj-hyperview](https://github.com/eamigo86/dj-hyperview)**<br>[docs](https://eamigo86.github.io/dj-hyperview/) | Django package for server-driven Hyperview mobile apps: renders, validates, caches and publishes screens from files or the database. |
+| **[graphene-django-extras](https://github.com/eamigo86/graphene-django-extras)** | Pagination, filtering, DRF serializer mutations and directives for graphene-django. Succeeded by django-graphex. |
+| **[graphene-django-subscriptions](https://github.com/eamigo86/graphene-django-subscriptions)** | GraphQL subscriptions over WebSockets for graphene-django with Django Channels. Merged into django-graphex as an optional extra. |
+| **[cube-solver-rust](https://github.com/eamigo86/cube-solver-rust)** | Rust desktop app that scans a Rubik's cube with the webcam and shows the solution as notation or step by step on an animated 3D cube. For macOS, Windows and Linux. |
+
+## Stack
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img src="assets/stack-dark.svg" alt="Stack. Languages: Python, Rust, JavaScript, TypeScript. Backend and APIs: Django, FastAPI, Litestar, GraphQL, Pydantic, Graphene, Django Channels / WebSockets, PyO3, REST, SOAP / XML. Data: PostgreSQL, MySQL, MongoDB, SQLite, Supabase. AI: LLMs, RAG, Agents, MCP, Claude. Cloud and DevOps: Docker, Google Cloud, GitHub Actions, Prometheus · Grafana. Frontend and mobile: HTML, CSS, TailwindCSS, HTMX, Alpine.js, Datastar, React Native / Expo, Hyperview (server-driven UI). Tools: Git, GitHub, GitLab, Jira. Practices: Clean/Hexagonal architecture, Testing/TDD, API design (REST / GraphQL), Microservices, CI/CD, Performance optimization, Open-source maintenance, Technical documentation" width="100%">
+</picture>
+
+The full career timeline is on [eamigo86.github.io](https://eamigo86.github.io/#career).
