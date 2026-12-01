@@ -5,7 +5,6 @@
 
 <p align="center">
   <a href="https://eamigo86.github.io/">Website</a> ·
-  <a href="https://eamigo86.github.io/es/">Sitio en español</a> ·
   <a href="https://www.linkedin.com/in/eamigo86/">LinkedIn</a>
 </p>
 
